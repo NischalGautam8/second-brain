@@ -47,7 +47,7 @@ Browser Extension                    Local Daemon (Node.js + Fastify)
 ### 1. Install & Build
 
 ```bash
-git clone https://github.com/your-org/second-brain.git
+git clone https://github.com/NischalGautam8/second-brain.git
 cd second-brain
 pnpm install
 pnpm build
@@ -132,7 +132,7 @@ provider:
     model: "llama3.2"
     embeddingModel: "nomic-embed-text"
   copilot:
-    authToken: "ghu_..."
+    authToken: "ghu_..."   
 
 ingestion:
   chunkSize: 1000
