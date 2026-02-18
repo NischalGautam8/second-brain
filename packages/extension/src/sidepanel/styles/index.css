@@ -1,0 +1,60 @@
+/* Side panel styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --border: 214.3 31.8% 91.4%;
+    --radius: 0.5rem;
+  }
+
+  body {
+    @apply bg-white text-gray-900 text-sm;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .chat-message {
+    @apply rounded-lg p-3 mb-3;
+  }
+
+  .chat-message-user {
+    @apply bg-blue-50 text-blue-900;
+  }
+
+  .chat-message-assistant {
+    @apply bg-gray-50 text-gray-900;
+  }
+
+  .source-card {
+    @apply border border-gray-200 rounded-lg p-3 mb-2 hover:border-blue-300 transition-colors;
+  }
+
+  .status-dot {
+    @apply w-2 h-2 rounded-full;
+  }
+
+  .status-dot-connected {
+    @apply bg-green-500;
+  }
+
+  .status-dot-disconnected {
+    @apply bg-red-500;
+  }
+
+  .status-dot-checking {
+    @apply bg-yellow-500 animate-pulse;
+  }
+}

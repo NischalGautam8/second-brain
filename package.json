@@ -1,0 +1,38 @@
+{
+  "name": "second-brain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local-first, privacy-respecting personal knowledge base powered by AI",
+  "scripts": {
+    "dev": "turbo run dev --filter=@second-brain/daemon",
+    "dev:extension": "turbo run dev --filter=@second-brain/extension",
+    "dev:all": "turbo run dev",
+    "build": "turbo run build",
+    "build:daemon": "turbo run build --filter=@second-brain/daemon",
+    "build:extension": "turbo run build --filter=@second-brain/extension",
+    "test": "turbo run test",
+    "test:unit": "turbo run test:unit",
+    "test:e2e": "turbo run test:e2e",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "start": "node packages/daemon/dist/index.js",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2",
+    "eslint": "^9.17.0",
+    "@typescript-eslint/eslint-plugin": "^8.19.1",
+    "@typescript-eslint/parser": "^8.19.1",
+    "prettier": "^3.4.2",
+    "eslint-config-prettier": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.4"
+}
