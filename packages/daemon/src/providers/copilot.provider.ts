@@ -40,7 +40,7 @@ export class CopilotProvider extends BaseProvider {
         'Editor-Version': 'second-brain/0.1.0',
       },
       body: JSON.stringify({
-        model: 'gpt-4o',
+        model: this.config.model ?? 'gpt-5-mini',
         messages,
         temperature: 0.3,
         max_tokens: 2000,

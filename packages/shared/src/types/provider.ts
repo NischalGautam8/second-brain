@@ -39,4 +39,5 @@ export interface OllamaConfig {
 
 export interface CopilotConfig {
   authToken: string;
+  model?: string;
 }

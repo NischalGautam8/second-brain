@@ -10,7 +10,7 @@ import { IngestService } from './services/ingest.service.js';
 import { QueryService } from './services/query.service.js';
 import { createServer } from './server/index.js';
 
-async function main(): Promise<void> {
+export async function main(): Promise<void> {
   // Load configuration
   const configService = new ConfigService();
   const config = configService.getConfig();
@@ -63,7 +63,12 @@ async function main(): Promise<void> {
   process.on('SIGINT', () => { void shutdown(); });
 }
 
-main().catch((err) => {
-  console.error('[Second Brain] Fatal error:', err);
-  process.exit(1);
-});
+// Only auto-run when executed directly (not when imported by CLI)
+const isDirectExecution = process.argv[1]?.endsWith('daemon/dist/index.js')
+  || process.argv[1]?.endsWith('daemon\\dist\\index.js');
+if (isDirectExecution) {
+  main().catch((err) => {
+    console.error('[Second Brain] Fatal error:', err);
+    process.exit(1);
+  });
+}

@@ -24,6 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+          registry-url: 'https://registry.npmjs.org'
           cache: 'pnpm'
 
       - name: Install dependencies
@@ -41,6 +42,11 @@ jobs:
         run: |
           cd packages/daemon
           tar -czf ../../second-brain-daemon-${{ github.ref_name }}.tar.gz dist/ package.json
+
+      - name: Publish CLI to npm
+        run: pnpm --filter @nishchal-gautam/second-brain publish --access public --no-git-checks
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2

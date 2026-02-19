@@ -10,6 +10,8 @@
     "build": "turbo run build",
     "build:daemon": "turbo run build --filter=@second-brain/daemon",
     "build:extension": "turbo run build --filter=@second-brain/extension",
+    "build:cli": "turbo run build --filter=@second-brain/second-brain",
+    "publish:cli": "cd packages/cli && npm publish --access public",
     "test": "turbo run test",
     "test:unit": "turbo run test:unit",
     "test:e2e": "turbo run test:e2e",

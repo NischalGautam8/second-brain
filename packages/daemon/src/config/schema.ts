@@ -28,6 +28,7 @@ const OllamaConfigSchema = z.object({
 
 const CopilotConfigSchema = z.object({
   authToken: z.string().min(1),
+  model: z.string().default('gpt-4o-mini'),
 });
 
 const ProviderConfigSchema = z.object({

@@ -1,0 +1,11 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="24" fill="#0F172A"/> <!-- Dark background -->
+  <path d="M64 24C44.1177 24 28 40.1177 28 60C28 68.8235 31.1765 76.9412 36.4706 83.2941C34.3529 86.4706 33.1765 90.1765 33.1765 94.1176C33.1765 101.176 38.8235 106.824 45.8824 106.824C49.8235 106.824 53.5294 105.647 56.7059 103.529C63.0588 108.824 71.1765 112 80 112C99.8824 112 116 95.8824 116 76C116 67.1765 112.824 59.0588 107.529 52.7059C109.647 49.5294 110.824 45.8235 110.824 41.8824C110.824 34.8235 105.176 29.1765 98.1176 29.1765C94.1765 29.1765 90.4706 30.3529 87.2941 32.4706C80.9412 27.1765 72.8235 24 64 24Z" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 44V88" stroke="#38BDF8" stroke-width="3" stroke-dasharray="2 4"/>
+  <circle cx="50" cy="50" r="3" fill="#38BDF8" />
+  <circle cx="78" cy="70" r="3" fill="#38BDF8" />
+  <circle cx="55" cy="85" r="3" fill="#38BDF8" />
+  <circle cx="85" cy="45" r="3" fill="#38BDF8" />
+  <path d="M50 50L64 44L85 45" stroke="#38BDF8" stroke-width="1.5" opacity="0.4"/>
+  <path d="M55 85L64 88L78 70" stroke="#38BDF8" stroke-width="1.5" opacity="0.4"/>
+</svg>

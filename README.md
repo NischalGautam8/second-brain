@@ -36,32 +36,49 @@ Browser Extension                    Local Daemon (Node.js + Fastify)
 
 ---
 
-## Quick Start
+## Prerequisites
 
-### Prerequisites
+- **Node.js**: >= 20.0.0
+- **pnpm**: >= 9.0.0 (required for Option 2)
+- **AI Provider**: One of Ollama (recommended for local use), OpenAI, or Anthropic.
 
-- Node.js >= 20
-- pnpm >= 9
-- One of: Ollama (recommended, free), OpenAI API key, Anthropic API key
+## Installation & Setup
 
-### 1. Install & Build
+
+### Option 1: Global NPM Install (Recommended)
+
+This is the easiest way to get the CLI tool.
 
 ```bash
-git clone https://github.com/NischalGautam8/second-brain.git
-cd second-brain
-pnpm install
-pnpm build
+# 1. Install the CLI globally
+npm install -g @nishchal-gautam/second-brain
+
+# 2. Run initial setup (configure AI providers, etc.)
+second-brain init
+
+# 3. Start the daemon
+second-brain start
 ```
 
-### 2. Start the Daemon
+### Option 2: Clone & Build (For Development)
+
+Use this if you want to contribute or run the latest source code.
 
 ```bash
+# 1. Clone the repository
+git clone https://github.com/NischalGautam8/second-brain.git
+cd second-brain
+
+# 2. Install dependencies & build
+pnpm install
+pnpm build
+
+# 3. Start the daemon
 pnpm start
-# or
-cd packages/daemon && pnpm dev
 ```
 
 The daemon will start on `http://127.0.0.1:21100`.
+
 
 Your auth token is auto-generated and saved to `~/.second-brain/config.yaml`.
 

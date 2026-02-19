@@ -13,6 +13,8 @@ export const OPENAI_DEFAULT_EMBEDDING_MODEL = 'text-embedding-3-small';
 export const OPENAI_EMBEDDING_DIMENSION = 1536;
 
 export const ANTHROPIC_DEFAULT_MODEL = 'claude-3-5-sonnet-20241022';
+export const COPILOT_DEFAULT_MODEL = 'gpt-5-mini';
+
 
 export const OLLAMA_DEFAULT_MODEL = 'llama3.2';
 export const OLLAMA_DEFAULT_EMBEDDING_MODEL = 'nomic-embed-text';
@@ -23,6 +25,7 @@ export const LOCAL_EMBEDDING_DIMENSION = 384;
 
 export const API_VERSION = 'v1';
 export const AUTH_HEADER = 'X-Second-Brain-Token';
+
 
 export const DEFAULT_EXCLUDE_PATTERNS = [
   '*://mail.google.com/*',

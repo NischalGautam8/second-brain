@@ -3,8 +3,11 @@
   "version": "0.1.0",
   "description": "Second Brain local daemon - ingest, store, and query your browsing history",
   "main": "./dist/index.js",
-  "bin": {
-    "second-brain": "./dist/index.js"
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
   },
   "scripts": {
     "build": "tsc",
